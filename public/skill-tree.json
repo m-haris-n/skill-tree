@@ -1,0 +1,1431 @@
+{
+    "_id": {
+        "$oid": "68ae8dce30eefab00ee61755"
+    },
+    "topic": "software engineer",
+    "levels": [
+        {
+            "level": {
+                "$numberInt": "1"
+            },
+            "skills": [
+                {
+                    "id": "SE1",
+                    "name": "Programming Basics",
+                    "category": "Programming",
+                    "difficulty": {
+                        "$numberInt": "1"
+                    },
+                    "parent_node": null,
+                    "prerequisites": []
+                },
+                {
+                    "id": "SE2",
+                    "name": "Command Line Basics",
+                    "category": "Tooling",
+                    "difficulty": {
+                        "$numberInt": "1"
+                    },
+                    "parent_node": null,
+                    "prerequisites": []
+                },
+                {
+                    "id": "SE3",
+                    "name": "Git Fundamentals",
+                    "category": "Tooling",
+                    "difficulty": {
+                        "$numberInt": "1"
+                    },
+                    "parent_node": null,
+                    "prerequisites": []
+                },
+                {
+                    "id": "SE4",
+                    "name": "Data Types & Collections Basics",
+                    "category": "CS Fundamentals",
+                    "difficulty": {
+                        "$numberInt": "1"
+                    },
+                    "parent_node": null,
+                    "prerequisites": []
+                },
+                {
+                    "id": "SE5",
+                    "name": "Discrete Math & Logic Basics",
+                    "category": "CS Fundamentals",
+                    "difficulty": {
+                        "$numberInt": "1"
+                    },
+                    "parent_node": null,
+                    "prerequisites": []
+                },
+                {
+                    "id": "SE6",
+                    "name": "Computer Organization Fundamentals",
+                    "category": "Systems",
+                    "difficulty": {
+                        "$numberInt": "1"
+                    },
+                    "parent_node": null,
+                    "prerequisites": []
+                },
+                {
+                    "id": "SE7",
+                    "name": "Internet & HTTP Basics",
+                    "category": "Systems",
+                    "difficulty": {
+                        "$numberInt": "1"
+                    },
+                    "parent_node": null,
+                    "prerequisites": []
+                },
+                {
+                    "id": "SE8",
+                    "name": "Operating Systems Basics",
+                    "category": "Systems",
+                    "difficulty": {
+                        "$numberInt": "1"
+                    },
+                    "parent_node": null,
+                    "prerequisites": []
+                },
+                {
+                    "id": "SE9",
+                    "name": "Debugging Fundamentals",
+                    "category": "Testing & Quality",
+                    "difficulty": {
+                        "$numberInt": "1"
+                    },
+                    "parent_node": null,
+                    "prerequisites": []
+                },
+                {
+                    "id": "SE10",
+                    "name": "HTML & CSS Fundamentals",
+                    "category": "Web Development",
+                    "difficulty": {
+                        "$numberInt": "1"
+                    },
+                    "parent_node": null,
+                    "prerequisites": []
+                },
+                {
+                    "id": "SE11",
+                    "name": "SQL & Relational Concepts Basics",
+                    "category": "Databases",
+                    "difficulty": {
+                        "$numberInt": "1"
+                    },
+                    "parent_node": null,
+                    "prerequisites": []
+                },
+                {
+                    "id": "SE12",
+                    "name": "SDLC & Agile Intro",
+                    "category": "Project & Process",
+                    "difficulty": {
+                        "$numberInt": "1"
+                    },
+                    "parent_node": null,
+                    "prerequisites": []
+                },
+                {
+                    "id": "SE13",
+                    "name": "Security Hygiene Basics",
+                    "category": "Security",
+                    "difficulty": {
+                        "$numberInt": "1"
+                    },
+                    "parent_node": null,
+                    "prerequisites": []
+                }
+            ]
+        },
+        {
+            "level": {
+                "$numberInt": "2"
+            },
+            "skills": [
+                {
+                    "id": "SE14",
+                    "name": "Object-Oriented Programming Foundations",
+                    "category": "Programming",
+                    "difficulty": {
+                        "$numberInt": "2"
+                    },
+                    "parent_node": "SE1",
+                    "prerequisites": [
+                        "SE1"
+                    ]
+                },
+                {
+                    "id": "SE15",
+                    "name": "Data Structures I (Arrays, Lists, Stacks, Queues)",
+                    "category": "CS Fundamentals",
+                    "difficulty": {
+                        "$numberInt": "2"
+                    },
+                    "parent_node": "SE4",
+                    "prerequisites": [
+                        "SE4"
+                    ]
+                },
+                {
+                    "id": "SE16",
+                    "name": "Algorithms I (Sorting, Searching, Big-O)",
+                    "category": "CS Fundamentals",
+                    "difficulty": {
+                        "$numberInt": "2"
+                    },
+                    "parent_node": "SE4",
+                    "prerequisites": [
+                        "SE4",
+                        "SE5"
+                    ]
+                },
+                {
+                    "id": "SE17",
+                    "name": "Functions, Modules, and Packages",
+                    "category": "Programming",
+                    "difficulty": {
+                        "$numberInt": "2"
+                    },
+                    "parent_node": "SE1",
+                    "prerequisites": [
+                        "SE1"
+                    ]
+                },
+                {
+                    "id": "SE18",
+                    "name": "Git Branching & Collaboration Workflows",
+                    "category": "Tooling",
+                    "difficulty": {
+                        "$numberInt": "2"
+                    },
+                    "parent_node": "SE3",
+                    "prerequisites": [
+                        "SE3"
+                    ]
+                },
+                {
+                    "id": "SE19",
+                    "name": "Shell Scripting Basics",
+                    "category": "Tooling",
+                    "difficulty": {
+                        "$numberInt": "2"
+                    },
+                    "parent_node": "SE2",
+                    "prerequisites": [
+                        "SE2"
+                    ]
+                },
+                {
+                    "id": "SE20",
+                    "name": "HTTP & REST Fundamentals",
+                    "category": "Web Development",
+                    "difficulty": {
+                        "$numberInt": "2"
+                    },
+                    "parent_node": "SE7",
+                    "prerequisites": [
+                        "SE7"
+                    ]
+                },
+                {
+                    "id": "SE21",
+                    "name": "Browser DevTools & Debugging",
+                    "category": "Web Development",
+                    "difficulty": {
+                        "$numberInt": "2"
+                    },
+                    "parent_node": "SE10",
+                    "prerequisites": [
+                        "SE10"
+                    ]
+                },
+                {
+                    "id": "SE22",
+                    "name": "Relational Modeling & SQL DML",
+                    "category": "Databases",
+                    "difficulty": {
+                        "$numberInt": "2"
+                    },
+                    "parent_node": "SE11",
+                    "prerequisites": [
+                        "SE11"
+                    ]
+                },
+                {
+                    "id": "SE23",
+                    "name": "Unit Testing Fundamentals",
+                    "category": "Testing & Quality",
+                    "difficulty": {
+                        "$numberInt": "2"
+                    },
+                    "parent_node": "SE9",
+                    "prerequisites": [
+                        "SE1",
+                        "SE9"
+                    ]
+                },
+                {
+                    "id": "SE24",
+                    "name": "Dependency & Build Management",
+                    "category": "Tooling",
+                    "difficulty": {
+                        "$numberInt": "2"
+                    },
+                    "parent_node": "SE3",
+                    "prerequisites": [
+                        "SE1",
+                        "SE3"
+                    ]
+                },
+                {
+                    "id": "SE25",
+                    "name": "Intro to Processes & Threads",
+                    "category": "Systems",
+                    "difficulty": {
+                        "$numberInt": "2"
+                    },
+                    "parent_node": "SE8",
+                    "prerequisites": [
+                        "SE8"
+                    ]
+                },
+                {
+                    "id": "SE26",
+                    "name": "Developer Security Practices Intro",
+                    "category": "Security",
+                    "difficulty": {
+                        "$numberInt": "2"
+                    },
+                    "parent_node": "SE13",
+                    "prerequisites": [
+                        "SE13"
+                    ]
+                },
+                {
+                    "id": "SE27",
+                    "name": "Requirements & User Stories",
+                    "category": "Project & Process",
+                    "difficulty": {
+                        "$numberInt": "2"
+                    },
+                    "parent_node": "SE12",
+                    "prerequisites": [
+                        "SE12"
+                    ]
+                }
+            ]
+        },
+        {
+            "level": {
+                "$numberInt": "3"
+            },
+            "skills": [
+                {
+                    "id": "SE28",
+                    "name": "Data Structures II (Hash Tables, Trees)",
+                    "category": "CS Fundamentals",
+                    "difficulty": {
+                        "$numberInt": "3"
+                    },
+                    "parent_node": "SE15",
+                    "prerequisites": [
+                        "SE15"
+                    ]
+                },
+                {
+                    "id": "SE29",
+                    "name": "Algorithms II (Recursion, Divide & Conquer)",
+                    "category": "CS Fundamentals",
+                    "difficulty": {
+                        "$numberInt": "3"
+                    },
+                    "parent_node": "SE16",
+                    "prerequisites": [
+                        "SE16",
+                        "SE15"
+                    ]
+                },
+                {
+                    "id": "SE30",
+                    "name": "Asynchronous Programming Basics",
+                    "category": "Programming",
+                    "difficulty": {
+                        "$numberInt": "3"
+                    },
+                    "parent_node": "SE17",
+                    "prerequisites": [
+                        "SE17"
+                    ]
+                },
+                {
+                    "id": "SE31",
+                    "name": "RESTful API Design",
+                    "category": "Web Development",
+                    "difficulty": {
+                        "$numberInt": "3"
+                    },
+                    "parent_node": "SE20",
+                    "prerequisites": [
+                        "SE20"
+                    ]
+                },
+                {
+                    "id": "SE32",
+                    "name": "Backend Development Fundamentals",
+                    "category": "Web Development",
+                    "difficulty": {
+                        "$numberInt": "3"
+                    },
+                    "parent_node": "SE20",
+                    "prerequisites": [
+                        "SE20",
+                        "SE17"
+                    ]
+                },
+                {
+                    "id": "SE33",
+                    "name": "Frontend Development Fundamentals (JS & DOM)",
+                    "category": "Web Development",
+                    "difficulty": {
+                        "$numberInt": "3"
+                    },
+                    "parent_node": "SE10",
+                    "prerequisites": [
+                        "SE10"
+                    ]
+                },
+                {
+                    "id": "SE34",
+                    "name": "Indexing & Query Optimization Basics",
+                    "category": "Databases",
+                    "difficulty": {
+                        "$numberInt": "3"
+                    },
+                    "parent_node": "SE22",
+                    "prerequisites": [
+                        "SE22"
+                    ]
+                },
+                {
+                    "id": "SE35",
+                    "name": "Transactions & ACID",
+                    "category": "Databases",
+                    "difficulty": {
+                        "$numberInt": "3"
+                    },
+                    "parent_node": "SE22",
+                    "prerequisites": [
+                        "SE22"
+                    ]
+                },
+                {
+                    "id": "SE36",
+                    "name": "OS Scheduling & Process Management",
+                    "category": "Systems",
+                    "difficulty": {
+                        "$numberInt": "3"
+                    },
+                    "parent_node": "SE25",
+                    "prerequisites": [
+                        "SE25",
+                        "SE8"
+                    ]
+                },
+                {
+                    "id": "SE37",
+                    "name": "Networking: DNS, TLS, Sockets",
+                    "category": "Systems",
+                    "difficulty": {
+                        "$numberInt": "3"
+                    },
+                    "parent_node": "SE7",
+                    "prerequisites": [
+                        "SE7"
+                    ]
+                },
+                {
+                    "id": "SE38",
+                    "name": "Build Tools & Bundlers",
+                    "category": "Tooling",
+                    "difficulty": {
+                        "$numberInt": "3"
+                    },
+                    "parent_node": "SE24",
+                    "prerequisites": [
+                        "SE24"
+                    ]
+                },
+                {
+                    "id": "SE39",
+                    "name": "Integration Testing & Test Doubles",
+                    "category": "Testing & Quality",
+                    "difficulty": {
+                        "$numberInt": "3"
+                    },
+                    "parent_node": "SE23",
+                    "prerequisites": [
+                        "SE23"
+                    ]
+                },
+                {
+                    "id": "SE40",
+                    "name": "Logging & Instrumentation Basics",
+                    "category": "Performance & Reliability",
+                    "difficulty": {
+                        "$numberInt": "3"
+                    },
+                    "parent_node": "SE9",
+                    "prerequisites": [
+                        "SE9"
+                    ]
+                },
+                {
+                    "id": "SE41",
+                    "name": "Secure Coding I (Validation, Auth Basics)",
+                    "category": "Security",
+                    "difficulty": {
+                        "$numberInt": "3"
+                    },
+                    "parent_node": "SE26",
+                    "prerequisites": [
+                        "SE26"
+                    ]
+                },
+                {
+                    "id": "SE42",
+                    "name": "Agile Estimation & Planning",
+                    "category": "Project & Process",
+                    "difficulty": {
+                        "$numberInt": "3"
+                    },
+                    "parent_node": "SE27",
+                    "prerequisites": [
+                        "SE27"
+                    ]
+                },
+                {
+                    "id": "SE43",
+                    "name": "Continuous Integration",
+                    "category": "DevOps & Cloud",
+                    "difficulty": {
+                        "$numberInt": "3"
+                    },
+                    "parent_node": "SE24",
+                    "prerequisites": [
+                        "SE24",
+                        "SE18"
+                    ]
+                },
+                {
+                    "id": "SE44",
+                    "name": "Code Review Practices",
+                    "category": "Project & Process",
+                    "difficulty": {
+                        "$numberInt": "3"
+                    },
+                    "parent_node": "SE27",
+                    "prerequisites": [
+                        "SE27",
+                        "SE18"
+                    ]
+                }
+            ]
+        },
+        {
+            "level": {
+                "$numberInt": "4"
+            },
+            "skills": [
+                {
+                    "id": "SE45",
+                    "name": "Data Structures III (Heaps, Balanced Trees, Graphs)",
+                    "category": "CS Fundamentals",
+                    "difficulty": {
+                        "$numberInt": "4"
+                    },
+                    "parent_node": "SE28",
+                    "prerequisites": [
+                        "SE28"
+                    ]
+                },
+                {
+                    "id": "SE46",
+                    "name": "Algorithms III (Graphs, Greedy, DP Basics)",
+                    "category": "CS Fundamentals",
+                    "difficulty": {
+                        "$numberInt": "4"
+                    },
+                    "parent_node": "SE29",
+                    "prerequisites": [
+                        "SE29",
+                        "SE28"
+                    ]
+                },
+                {
+                    "id": "SE47",
+                    "name": "Concurrency & Synchronization",
+                    "category": "Systems",
+                    "difficulty": {
+                        "$numberInt": "4"
+                    },
+                    "parent_node": "SE36",
+                    "prerequisites": [
+                        "SE36"
+                    ]
+                },
+                {
+                    "id": "SE48",
+                    "name": "Network Programming & Protocols (gRPC/WebSockets)",
+                    "category": "Systems",
+                    "difficulty": {
+                        "$numberInt": "4"
+                    },
+                    "parent_node": "SE37",
+                    "prerequisites": [
+                        "SE37"
+                    ]
+                },
+                {
+                    "id": "SE49",
+                    "name": "Backend Framework Proficiency",
+                    "category": "Web Development",
+                    "difficulty": {
+                        "$numberInt": "3"
+                    },
+                    "parent_node": "SE32",
+                    "prerequisites": [
+                        "SE32"
+                    ]
+                },
+                {
+                    "id": "SE50",
+                    "name": "Frontend Framework Proficiency",
+                    "category": "Web Development",
+                    "difficulty": {
+                        "$numberInt": "3"
+                    },
+                    "parent_node": "SE33",
+                    "prerequisites": [
+                        "SE33"
+                    ]
+                },
+                {
+                    "id": "SE51",
+                    "name": "API Security & Auth (OAuth2, JWT)",
+                    "category": "Security",
+                    "difficulty": {
+                        "$numberInt": "4"
+                    },
+                    "parent_node": "SE41",
+                    "prerequisites": [
+                        "SE41",
+                        "SE31"
+                    ]
+                },
+                {
+                    "id": "SE52",
+                    "name": "Schema Design & Normalization",
+                    "category": "Databases",
+                    "difficulty": {
+                        "$numberInt": "3"
+                    },
+                    "parent_node": "SE35",
+                    "prerequisites": [
+                        "SE22",
+                        "SE35"
+                    ]
+                },
+                {
+                    "id": "SE53",
+                    "name": "Caching Strategies (Client/Server, CDN)",
+                    "category": "Performance & Reliability",
+                    "difficulty": {
+                        "$numberInt": "3"
+                    },
+                    "parent_node": "SE40",
+                    "prerequisites": [
+                        "SE40",
+                        "SE20"
+                    ]
+                },
+                {
+                    "id": "SE54",
+                    "name": "Continuous Delivery & Deployment",
+                    "category": "DevOps & Cloud",
+                    "difficulty": {
+                        "$numberInt": "4"
+                    },
+                    "parent_node": "SE43",
+                    "prerequisites": [
+                        "SE43"
+                    ]
+                },
+                {
+                    "id": "SE55",
+                    "name": "Containerization with Docker",
+                    "category": "DevOps & Cloud",
+                    "difficulty": {
+                        "$numberInt": "4"
+                    },
+                    "parent_node": "SE43",
+                    "prerequisites": [
+                        "SE43"
+                    ]
+                },
+                {
+                    "id": "SE56",
+                    "name": "Cloud Fundamentals (IaaS/PaaS, IAM, Storage)",
+                    "category": "DevOps & Cloud",
+                    "difficulty": {
+                        "$numberInt": "4"
+                    },
+                    "parent_node": "SE43",
+                    "prerequisites": [
+                        "SE43"
+                    ]
+                },
+                {
+                    "id": "SE57",
+                    "name": "Monitoring & Alerting Fundamentals",
+                    "category": "Performance & Reliability",
+                    "difficulty": {
+                        "$numberInt": "3"
+                    },
+                    "parent_node": "SE40",
+                    "prerequisites": [
+                        "SE40"
+                    ]
+                },
+                {
+                    "id": "SE58",
+                    "name": "Test Automation & Coverage",
+                    "category": "Testing & Quality",
+                    "difficulty": {
+                        "$numberInt": "3"
+                    },
+                    "parent_node": "SE39",
+                    "prerequisites": [
+                        "SE39"
+                    ]
+                },
+                {
+                    "id": "SE59",
+                    "name": "Code Quality & Static Analysis",
+                    "category": "Testing & Quality",
+                    "difficulty": {
+                        "$numberInt": "3"
+                    },
+                    "parent_node": "SE39",
+                    "prerequisites": [
+                        "SE39"
+                    ]
+                },
+                {
+                    "id": "SE60",
+                    "name": "Architectural Patterns (Layered, MVC)",
+                    "category": "Software Design & Architecture",
+                    "difficulty": {
+                        "$numberInt": "3"
+                    },
+                    "parent_node": "SE17",
+                    "prerequisites": [
+                        "SE17",
+                        "SE31",
+                        "SE32"
+                    ]
+                },
+                {
+                    "id": "SE61",
+                    "name": "Traceability & Documentation",
+                    "category": "Project & Process",
+                    "difficulty": {
+                        "$numberInt": "3"
+                    },
+                    "parent_node": "SE42",
+                    "prerequisites": [
+                        "SE42"
+                    ]
+                },
+                {
+                    "id": "SE62",
+                    "name": "Secrets Management",
+                    "category": "Security",
+                    "difficulty": {
+                        "$numberInt": "4"
+                    },
+                    "parent_node": "SE41",
+                    "prerequisites": [
+                        "SE41"
+                    ]
+                },
+                {
+                    "id": "SE109",
+                    "name": "Type Systems & Generics",
+                    "category": "Programming",
+                    "difficulty": {
+                        "$numberInt": "3"
+                    },
+                    "parent_node": "SE17",
+                    "prerequisites": [
+                        "SE17",
+                        "SE14"
+                    ]
+                }
+            ]
+        },
+        {
+            "level": {
+                "$numberInt": "5"
+            },
+            "skills": [
+                {
+                    "id": "SE63",
+                    "name": "Advanced Algorithms (DP, Complexity)",
+                    "category": "CS Fundamentals",
+                    "difficulty": {
+                        "$numberInt": "4"
+                    },
+                    "parent_node": "SE46",
+                    "prerequisites": [
+                        "SE46"
+                    ]
+                },
+                {
+                    "id": "SE64",
+                    "name": "Distributed Systems Fundamentals (CAP, Replication)",
+                    "category": "Systems",
+                    "difficulty": {
+                        "$numberInt": "4"
+                    },
+                    "parent_node": "SE48",
+                    "prerequisites": [
+                        "SE48"
+                    ]
+                },
+                {
+                    "id": "SE65",
+                    "name": "Microservices Architecture",
+                    "category": "Software Design & Architecture",
+                    "difficulty": {
+                        "$numberInt": "4"
+                    },
+                    "parent_node": "SE60",
+                    "prerequisites": [
+                        "SE60",
+                        "SE31",
+                        "SE49"
+                    ]
+                },
+                {
+                    "id": "SE66",
+                    "name": "Domain-Driven Design (DDD) Essentials",
+                    "category": "Software Design & Architecture",
+                    "difficulty": {
+                        "$numberInt": "4"
+                    },
+                    "parent_node": "SE60",
+                    "prerequisites": [
+                        "SE60"
+                    ]
+                },
+                {
+                    "id": "SE67",
+                    "name": "Performance Profiling & Optimization",
+                    "category": "Performance & Reliability",
+                    "difficulty": {
+                        "$numberInt": "4"
+                    },
+                    "parent_node": "SE57",
+                    "prerequisites": [
+                        "SE57",
+                        "SE45"
+                    ]
+                },
+                {
+                    "id": "SE68",
+                    "name": "Advanced Relational Performance (Query Plans)",
+                    "category": "Databases",
+                    "difficulty": {
+                        "$numberInt": "4"
+                    },
+                    "parent_node": "SE34",
+                    "prerequisites": [
+                        "SE34",
+                        "SE52"
+                    ]
+                },
+                {
+                    "id": "SE69",
+                    "name": "NoSQL Datastores (Key-Value, Document)",
+                    "category": "Databases",
+                    "difficulty": {
+                        "$numberInt": "4"
+                    },
+                    "parent_node": "SE22",
+                    "prerequisites": [
+                        "SE22",
+                        "SE56"
+                    ]
+                },
+                {
+                    "id": "SE70",
+                    "name": "Messaging & Event-Driven Architecture",
+                    "category": "Software Design & Architecture",
+                    "difficulty": {
+                        "$numberInt": "4"
+                    },
+                    "parent_node": "SE60",
+                    "prerequisites": [
+                        "SE60",
+                        "SE48"
+                    ]
+                },
+                {
+                    "id": "SE71",
+                    "name": "CI/CD Pipelines at Scale",
+                    "category": "DevOps & Cloud",
+                    "difficulty": {
+                        "$numberInt": "4"
+                    },
+                    "parent_node": "SE54",
+                    "prerequisites": [
+                        "SE54",
+                        "SE55"
+                    ]
+                },
+                {
+                    "id": "SE72",
+                    "name": "Kubernetes & Orchestration Basics",
+                    "category": "DevOps & Cloud",
+                    "difficulty": {
+                        "$numberInt": "4"
+                    },
+                    "parent_node": "SE55",
+                    "prerequisites": [
+                        "SE55",
+                        "SE56"
+                    ]
+                },
+                {
+                    "id": "SE73",
+                    "name": "Infrastructure as Code",
+                    "category": "DevOps & Cloud",
+                    "difficulty": {
+                        "$numberInt": "4"
+                    },
+                    "parent_node": "SE56",
+                    "prerequisites": [
+                        "SE56"
+                    ]
+                },
+                {
+                    "id": "SE74",
+                    "name": "SRE Principles (SLIs/SLOs/Error Budgets)",
+                    "category": "Performance & Reliability",
+                    "difficulty": {
+                        "$numberInt": "4"
+                    },
+                    "parent_node": "SE57",
+                    "prerequisites": [
+                        "SE57"
+                    ]
+                },
+                {
+                    "id": "SE75",
+                    "name": "Advanced Testing Strategies (Contract, Property-Based)",
+                    "category": "Testing & Quality",
+                    "difficulty": {
+                        "$numberInt": "4"
+                    },
+                    "parent_node": "SE58",
+                    "prerequisites": [
+                        "SE58",
+                        "SE31"
+                    ]
+                },
+                {
+                    "id": "SE76",
+                    "name": "Secure SDLC & Threat Modeling",
+                    "category": "Security",
+                    "difficulty": {
+                        "$numberInt": "4"
+                    },
+                    "parent_node": "SE62",
+                    "prerequisites": [
+                        "SE62",
+                        "SE61"
+                    ]
+                },
+                {
+                    "id": "SE77",
+                    "name": "Incident Response & Postmortems",
+                    "category": "Performance & Reliability",
+                    "difficulty": {
+                        "$numberInt": "4"
+                    },
+                    "parent_node": "SE57",
+                    "prerequisites": [
+                        "SE57"
+                    ]
+                },
+                {
+                    "id": "SE78",
+                    "name": "Team Leadership & Mentoring",
+                    "category": "Project & Process",
+                    "difficulty": {
+                        "$numberInt": "4"
+                    },
+                    "parent_node": "SE61",
+                    "prerequisites": [
+                        "SE61",
+                        "SE44"
+                    ]
+                },
+                {
+                    "id": "SE110",
+                    "name": "Metaprogramming & Reflection",
+                    "category": "Programming",
+                    "difficulty": {
+                        "$numberInt": "4"
+                    },
+                    "parent_node": "SE109",
+                    "prerequisites": [
+                        "SE109"
+                    ]
+                },
+                {
+                    "id": "SE111",
+                    "name": "API Versioning & Backward Compatibility",
+                    "category": "Web Development",
+                    "difficulty": {
+                        "$numberInt": "4"
+                    },
+                    "parent_node": "SE31",
+                    "prerequisites": [
+                        "SE31",
+                        "SE49"
+                    ]
+                }
+            ]
+        },
+        {
+            "level": {
+                "$numberInt": "6"
+            },
+            "skills": [
+                {
+                    "id": "SE79",
+                    "name": "Advanced Concurrency & Parallelism",
+                    "category": "Systems",
+                    "difficulty": {
+                        "$numberInt": "5"
+                    },
+                    "parent_node": "SE47",
+                    "prerequisites": [
+                        "SE47",
+                        "SE45"
+                    ]
+                },
+                {
+                    "id": "SE80",
+                    "name": "Distributed Systems Patterns (Consensus, Leader Election)",
+                    "category": "Systems",
+                    "difficulty": {
+                        "$numberInt": "5"
+                    },
+                    "parent_node": "SE64",
+                    "prerequisites": [
+                        "SE64"
+                    ]
+                },
+                {
+                    "id": "SE81",
+                    "name": "Data Streaming Platforms (Kafka/Pulsar)",
+                    "category": "Databases",
+                    "difficulty": {
+                        "$numberInt": "4"
+                    },
+                    "parent_node": "SE70",
+                    "prerequisites": [
+                        "SE70"
+                    ]
+                },
+                {
+                    "id": "SE82",
+                    "name": "GraphQL & Alternative API Paradigms",
+                    "category": "Web Development",
+                    "difficulty": {
+                        "$numberInt": "4"
+                    },
+                    "parent_node": "SE31",
+                    "prerequisites": [
+                        "SE31",
+                        "SE49",
+                        "SE50"
+                    ]
+                },
+                {
+                    "id": "SE83",
+                    "name": "Frontend Performance & Accessibility",
+                    "category": "Web Development",
+                    "difficulty": {
+                        "$numberInt": "4"
+                    },
+                    "parent_node": "SE50",
+                    "prerequisites": [
+                        "SE50"
+                    ]
+                },
+                {
+                    "id": "SE84",
+                    "name": "Backend Performance & Scalability",
+                    "category": "Performance & Reliability",
+                    "difficulty": {
+                        "$numberInt": "4"
+                    },
+                    "parent_node": "SE67",
+                    "prerequisites": [
+                        "SE67",
+                        "SE53"
+                    ]
+                },
+                {
+                    "id": "SE85",
+                    "name": "Advanced Security Engineering (Crypto, Protocols)",
+                    "category": "Security",
+                    "difficulty": {
+                        "$numberInt": "5"
+                    },
+                    "parent_node": "SE62",
+                    "prerequisites": [
+                        "SE62",
+                        "SE48"
+                    ]
+                },
+                {
+                    "id": "SE86",
+                    "name": "Observability (Tracing, Metrics Correlation)",
+                    "category": "Performance & Reliability",
+                    "difficulty": {
+                        "$numberInt": "4"
+                    },
+                    "parent_node": "SE57",
+                    "prerequisites": [
+                        "SE57",
+                        "SE74"
+                    ]
+                },
+                {
+                    "id": "SE87",
+                    "name": "Data Modeling for Analytics & Warehousing",
+                    "category": "Databases",
+                    "difficulty": {
+                        "$numberInt": "4"
+                    },
+                    "parent_node": "SE52",
+                    "prerequisites": [
+                        "SE52",
+                        "SE68"
+                    ]
+                },
+                {
+                    "id": "SE88",
+                    "name": "Cloud Architecture & Cost Optimization",
+                    "category": "DevOps & Cloud",
+                    "difficulty": {
+                        "$numberInt": "4"
+                    },
+                    "parent_node": "SE56",
+                    "prerequisites": [
+                        "SE56",
+                        "SE71"
+                    ]
+                },
+                {
+                    "id": "SE89",
+                    "name": "Continuous Verification & Chaos Engineering",
+                    "category": "Performance & Reliability",
+                    "difficulty": {
+                        "$numberInt": "5"
+                    },
+                    "parent_node": "SE74",
+                    "prerequisites": [
+                        "SE74",
+                        "SE64"
+                    ]
+                },
+                {
+                    "id": "SE90",
+                    "name": "Advanced Build & Release Engineering",
+                    "category": "Tooling",
+                    "difficulty": {
+                        "$numberInt": "4"
+                    },
+                    "parent_node": "SE38",
+                    "prerequisites": [
+                        "SE38",
+                        "SE71"
+                    ]
+                },
+                {
+                    "id": "SE91",
+                    "name": "Compliance & Privacy Engineering",
+                    "category": "Security",
+                    "difficulty": {
+                        "$numberInt": "4"
+                    },
+                    "parent_node": "SE76",
+                    "prerequisites": [
+                        "SE76"
+                    ]
+                },
+                {
+                    "id": "SE92",
+                    "name": "Product Thinking & Roadmapping",
+                    "category": "Project & Process",
+                    "difficulty": {
+                        "$numberInt": "4"
+                    },
+                    "parent_node": "SE78",
+                    "prerequisites": [
+                        "SE78"
+                    ]
+                },
+                {
+                    "id": "SE94",
+                    "name": "API Gateways & Service Mesh",
+                    "category": "DevOps & Cloud",
+                    "difficulty": {
+                        "$numberInt": "4"
+                    },
+                    "parent_node": "SE72",
+                    "prerequisites": [
+                        "SE72",
+                        "SE65"
+                    ]
+                },
+                {
+                    "id": "SE112",
+                    "name": "Low-level Programming & Memory Management",
+                    "category": "Programming",
+                    "difficulty": {
+                        "$numberInt": "4"
+                    },
+                    "parent_node": "SE6",
+                    "prerequisites": [
+                        "SE6"
+                    ]
+                }
+            ]
+        },
+        {
+            "level": {
+                "$numberInt": "7"
+            },
+            "skills": [
+                {
+                    "id": "SE95",
+                    "name": "System Design Mastery (End-to-End Tradeoffs)",
+                    "category": "Software Design & Architecture",
+                    "difficulty": {
+                        "$numberInt": "5"
+                    },
+                    "parent_node": "SE65",
+                    "prerequisites": [
+                        "SE65",
+                        "SE64",
+                        "SE80"
+                    ]
+                },
+                {
+                    "id": "SE96",
+                    "name": "Large-Scale Distributed Data Systems",
+                    "category": "Systems",
+                    "difficulty": {
+                        "$numberInt": "5"
+                    },
+                    "parent_node": "SE80",
+                    "prerequisites": [
+                        "SE80",
+                        "SE68",
+                        "SE81"
+                    ]
+                },
+                {
+                    "id": "SE97",
+                    "name": "Reliability Engineering at Scale (Multi-Region, DR)",
+                    "category": "Performance & Reliability",
+                    "difficulty": {
+                        "$numberInt": "5"
+                    },
+                    "parent_node": "SE89",
+                    "prerequisites": [
+                        "SE89",
+                        "SE88"
+                    ]
+                },
+                {
+                    "id": "SE98",
+                    "name": "Security Architecture & Zero Trust",
+                    "category": "Security",
+                    "difficulty": {
+                        "$numberInt": "5"
+                    },
+                    "parent_node": "SE85",
+                    "prerequisites": [
+                        "SE85",
+                        "SE88"
+                    ]
+                },
+                {
+                    "id": "SE99",
+                    "name": "Organizational Architecture & Tech Strategy",
+                    "category": "Project & Process",
+                    "difficulty": {
+                        "$numberInt": "5"
+                    },
+                    "parent_node": "SE92",
+                    "prerequisites": [
+                        "SE92",
+                        "SE71"
+                    ]
+                },
+                {
+                    "id": "SE100",
+                    "name": "Developer Experience Platform Engineering",
+                    "category": "Tooling",
+                    "difficulty": {
+                        "$numberInt": "5"
+                    },
+                    "parent_node": "SE90",
+                    "prerequisites": [
+                        "SE90",
+                        "SE71",
+                        "SE72"
+                    ]
+                },
+                {
+                    "id": "SE101",
+                    "name": "Advanced DevOps & Platform Ops (Multi-Cloud, GitOps)",
+                    "category": "DevOps & Cloud",
+                    "difficulty": {
+                        "$numberInt": "5"
+                    },
+                    "parent_node": "SE88",
+                    "prerequisites": [
+                        "SE88",
+                        "SE73",
+                        "SE72"
+                    ]
+                },
+                {
+                    "id": "SE102",
+                    "name": "High-Performance & Low-Latency Systems",
+                    "category": "Systems",
+                    "difficulty": {
+                        "$numberInt": "5"
+                    },
+                    "parent_node": "SE79",
+                    "prerequisites": [
+                        "SE79",
+                        "SE67"
+                    ]
+                },
+                {
+                    "id": "SE103",
+                    "name": "GRC Leadership (Governance, Risk, Compliance)",
+                    "category": "Project & Process",
+                    "difficulty": {
+                        "$numberInt": "5"
+                    },
+                    "parent_node": "SE92",
+                    "prerequisites": [
+                        "SE92",
+                        "SE91"
+                    ]
+                },
+                {
+                    "id": "SE104",
+                    "name": "Ethical, Sustainable, and Inclusive Engineering",
+                    "category": "Project & Process",
+                    "difficulty": {
+                        "$numberInt": "5"
+                    },
+                    "parent_node": "SE92",
+                    "prerequisites": [
+                        "SE92"
+                    ]
+                },
+                {
+                    "id": "SE105",
+                    "name": "Advanced Testing at Scale (Fuzzing, Formal Methods)",
+                    "category": "Testing & Quality",
+                    "difficulty": {
+                        "$numberInt": "5"
+                    },
+                    "parent_node": "SE75",
+                    "prerequisites": [
+                        "SE75",
+                        "SE85"
+                    ]
+                },
+                {
+                    "id": "SE106",
+                    "name": "API Ecosystem Strategy (Monetization, Governance)",
+                    "category": "Web Development",
+                    "difficulty": {
+                        "$numberInt": "5"
+                    },
+                    "parent_node": "SE82",
+                    "prerequisites": [
+                        "SE82",
+                        "SE65"
+                    ]
+                },
+                {
+                    "id": "SE107",
+                    "name": "Data Governance & Lineage",
+                    "category": "Databases",
+                    "difficulty": {
+                        "$numberInt": "5"
+                    },
+                    "parent_node": "SE87",
+                    "prerequisites": [
+                        "SE87",
+                        "SE91"
+                    ]
+                },
+                {
+                    "id": "SE108",
+                    "name": "Edge & IoT Systems Engineering",
+                    "category": "Systems",
+                    "difficulty": {
+                        "$numberInt": "5"
+                    },
+                    "parent_node": "SE64",
+                    "prerequisites": [
+                        "SE64",
+                        "SE48"
+                    ]
+                },
+                {
+                    "id": "SE114",
+                    "name": "Language and Paradigm Mastery (FP/OOP/Hybrid)",
+                    "category": "Programming",
+                    "difficulty": {
+                        "$numberInt": "5"
+                    },
+                    "parent_node": "SE110",
+                    "prerequisites": [
+                        "SE110",
+                        "SE30"
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,52 @@
+# React + D3 + React Flow Radial Dendrogram Project Rules
+
+## Project Overview
+This is a radial dendrogram editor that combines D3 for layout calculation and React Flow for rendering interactive skill trees.
+
+## Architecture
+- **D3**: Handles radial layout calculations and node positioning
+- **React Flow**: Manages rendering, interactions, and edge connections
+- **Next.js**: App framework with TypeScript
+- **Tailwind CSS**: Styling with dark/light theme support
+
+## Key Components
+- `RadialDendrogramFlow`: Main visualization component
+- `CustomNode`: Interactive skill nodes with hover effects
+- `FloatingEdge`: Custom edge rendering with curvature control
+- `NodeInfoPopup`: Sliding side panel for node details
+- `ThemeToggle`: Dark/light mode switcher
+
+## Code Standards
+- Use TypeScript interfaces for all data structures
+- Implement proper React hooks (useState, useEffect, useCallback)
+- Use CSS custom properties for theme switching
+- Maintain consistent naming conventions (PascalCase for components)
+
+## D3 Integration
+- Use `d3.hierarchy` and `d3.cluster` for radial layouts
+- Convert polar coordinates to Cartesian for React Flow
+- Implement proper separation algorithms to prevent node overlap
+
+## React Flow Patterns
+- Custom node types for specialized rendering
+- Floating edges for better connection handling
+- Proper z-index management for overlays
+- Responsive viewport controls
+
+## Theme System
+- CSS custom properties for color management
+- Automatic system theme detection
+- Manual theme override capability
+- Smooth transitions between themes
+
+## Performance Considerations
+- Memoize expensive calculations with useMemo
+- Use refs to avoid circular dependencies
+- Implement proper cleanup in useEffect hooks
+- Optimize re-renders with React.memo
+
+## File Organization
+- Components in `/src/components/`
+- Pages in `/src/app/`
+- Global styles in `/src/app/globals.css`
+- Type definitions alongside components
