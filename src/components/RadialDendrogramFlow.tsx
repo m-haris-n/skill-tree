@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useEffect, useMemo, useState, useCallback } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import {
   ReactFlow,
   Background,
@@ -69,7 +69,7 @@ function RadialDendrogramFlowInner() {
   const [isLoading, setIsLoading] = useState(true);
   const [selectedNode, setSelectedNode] = useState<CustomNodeData | null>(null);
   const [skillMap, setSkillMap] = useState<Map<string, { name: string; id: string }>>(new Map());
-  const { fitView, setCenter, getZoom } = useReactFlow();
+  const { setCenter, getZoom } = useReactFlow();
 
   // Handle node click - using refs to avoid circular dependency
   const nodesRef = React.useRef<Node[]>([]);
